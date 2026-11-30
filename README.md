@@ -109,3 +109,7 @@ The site at [factus10.github.io/okifake](https://factus10.github.io/okifake/) is
 - `tools/` — the font-extraction script and the transcript of the scanned page it aligns against
 - `cli/` — the command-line renderer
 - `integrations/` — the pandoc filter
+
+## See also
+
+- [AlpsPlot](https://github.com/factus10/alps-plotter) ([try it online](https://factus10.github.io/alps-plotter/)): a sibling project that emulates the Alps four-pen plotter in the Commodore 1520, Atari 1020, Tandy CGP-115, Sharp MZ-700 and CE-150. It runs plotter BASIC programs and draws them in ballpoint ink.
